@@ -1,0 +1,25 @@
+
+> smart-classroom-backend@1.0.0 seed
+> node dummyDataGenerator.js --clear
+
+MongoDB Connected: ac-ctwyi5k-shard-00-00.2nhhcm3.mongodb.net
+Clearing existing test collections...
+Error generating dummy data: MongoServerError: E11000 duplicate key error collection: test.students index: rollNo_1 dup key: { rollNo: "S1116" }
+    at InsertOneOperation.handleOk (d:\summer internship project 1\final1\smart-classroom-analytics\smart-classroom-analytics\backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at tryOperation (d:\summer internship project 1\final1\smart-classroom-analytics\smart-classroom-analytics\backend\node_modules\mongodb\lib\operations\execute_operation.js:214:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (d:\summer internship project 1\final1\smart-classroom-analytics\smart-classroom-analytics\backend\node_modules\mongodb\lib\operations\execute_operation.js:78:16)
+    at async Collection.insertOne (d:\summer internship project 1\final1\smart-classroom-analytics\smart-classroom-analytics\backend\node_modules\mongodb\lib\collection.js:154:16) {
+  errorLabelSet: Set(0) {},
+  errorResponse: {
+    index: 0,
+    code: 11000,
+    errmsg: 'E11000 duplicate key error collection: test.students index: rollNo_1 dup key: { rollNo: "S1116" }',
+    keyPattern: { rollNo: 1 },
+    keyValue: { rollNo: 'S1116' }
+  },
+  index: 0,
+  code: 11000,
+  keyPattern: { rollNo: 1 },
+  keyValue: { rollNo: 'S1116' }
+}

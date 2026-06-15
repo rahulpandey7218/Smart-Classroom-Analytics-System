@@ -1,0 +1,11 @@
+MongoDB Connected: ac-ctwyi5k-shard-00-02.2nhhcm3.mongodb.net
+Clearing existing test collections...
+Dummy data generation complete:
+  admins: 5
+  teachers: 30
+  classes: 20
+  students: 200
+  assignments: 120
+  attendance entries: 500
+  performance entries: approx. 600
+  notifications: 200
