@@ -142,4 +142,4 @@ python app.py
 8. AI-Based Performance Prediction
 
 ## Authors
-Final Year Project - Smart Classroom Analytics
+ Project - Smart Classroom Analytics
